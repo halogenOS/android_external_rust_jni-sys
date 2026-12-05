@@ -1,0 +1,5 @@
+filegroup {
+    name: "external_rust_jni-sys_license_text",
+    srcs: ["LICENSE-APACHE"],
+    visibility: [":__subpackages__"],
+}

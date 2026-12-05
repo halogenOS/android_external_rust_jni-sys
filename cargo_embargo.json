@@ -1,0 +1,25 @@
+{
+  "features": [],
+  "min_sdk_version": "29",
+  "run_cargo": false,
+  "module_name_overrides": {
+    "external_rust_crates_jni-sys_license": "external_rust_crates_jni-sys-0.4_license",
+    "libjni_sys": "libjni_sys_0_4"
+  },
+  "package": {
+    "jni-sys": {
+      "license_text": [
+        "LICENSE-APACHE"
+      ],
+      "add_toplevel_block": "license_text.bp.fragment"
+    },
+    "jni-sys-macros": {
+      "license_text": [
+        ":external_rust_jni-sys_license_text"
+      ]
+    }
+  },
+  "workspace_excludes": [
+    "systest"
+  ]
+}
